@@ -1,0 +1,10 @@
+src/
+  components/   Semua component JSX; satu file untuk setiap section asli
+  data/         Urutan CSS dan JavaScript asli per halaman
+  pages/        Tujuh halaman, disusun sesuai urutan section HTML sumber
+  styles/       Override root React
+  App.jsx       Routing dan layout bersama
+  main.jsx      Entry point React
+
+public/tripzap-assets/source/ berisi aset yang disimpan dari setiap Webpage Complete.
+CSS dan library JavaScript tema dimuat sesuai urutan sumber halaman.
